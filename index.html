@@ -207,7 +207,7 @@
                 let items = productosFiltrados.slice(start, end);
                 
                 if (items.length === 0 && paginaActual === 0) {
-                    let msgVacio = (stateCat === 'PROMO_FECHA' && !stateSearch) ? 'Feria de Armas 2026: del jueves 10/12 al sábado 12/12. Los productos aparecen acá cuando empieza la feria.' : 'No se encontraron productos';
+                    let msgVacio = (stateCat === 'PROMO_FECHA' && !stateSearch) ? 'Feria de Armas 2026: del jueves 17/12 al sábado 19/12. Los productos aparecen acá cuando empieza la feria.' : 'No se encontraron productos';
                     document.getElementById('grilla-productos').innerHTML = '<div class="col-12 text-center py-5"><h5 class="text-muted">' + msgVacio + '</h5></div>'; return;
                 }
                 
