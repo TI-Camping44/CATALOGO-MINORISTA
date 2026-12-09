@@ -37,8 +37,8 @@ CAMPANAS = [
     {"nombre": "🖤 BLACK FRIDAY", "desde": "2026-11-27 03:00:00", "hasta": "2026-12-01 02:59:59",
      "msg": "Black Friday: del viernes 27/11 al lunes 30/11. Los productos aparecen acá cuando empieza la promo.",
      "color": "#000000"},
-    {"nombre": "🎯 FERIA DE ARMAS", "desde": "2026-12-10 03:00:00", "hasta": "2026-12-13 02:59:59",
-     "msg": "Feria de Armas 2026: del jueves 10/12 al sábado 12/12. Los productos aparecen acá cuando empieza la feria.",
+    {"nombre": "🎯 FERIA DE ARMAS", "desde": "2026-12-17 03:00:00", "hasta": "2026-12-20 02:59:59",
+     "msg": "Feria de Armas 2026: del jueves 17/12 al sábado 19/12. Los productos aparecen acá cuando empieza la feria.",
      "color": "#081226"},
 ]
 
